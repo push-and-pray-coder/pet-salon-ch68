@@ -24,3 +24,5 @@ for (let i=0; i < names.length; i++){
 
     myList.appendChild(li);
 }
+
+names.unshift("noodles");
