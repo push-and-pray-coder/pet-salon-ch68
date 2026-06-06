@@ -1,0 +1,23 @@
+/* *{
+    border: red 1px solid;
+}  */
+/*104 Course examples*/
+.my-class{
+    color: blue;
+}
+
+body{
+    background-color: #F4F3F1;
+    color: #2F3E36;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.125rem;
+}
+
+nav{
+    background-color: #8A9A86;
+}
+
+h1,h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
