@@ -4,33 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="./css/style.css">
     <title>Registration</title>
 </head>
-<body">
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">Pet Salon</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-            data-bs-target="#navbarNavAltMarkup"
-            aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-                <div class="navbar-nav">
-                    <a class="nav-link" href="index.html">Home</a>
-                    <a class="nav-link active"  href="registration.html">Registration</a>
-                    <a class="nav-link" href="services.html">Services</a>
-                </div>
-            </div>
+<body>
+<nav class="navbar">
+    <div class="container-fluid d-flex align-items-center px-4">
+        <a class="navbar-brand fs-2 d-flex align-items-center gap-2" href="index.html">
+        <img src="images/logo.png" alt="Pet Salon logo" class="logo">
+        <span>Pet Salon</span>
+        </a>
+        <div class="navbar-nav ms-auto d-flex flex-row fs-4">
+            <a class="nav-link px-3 active" href="index.html">Home</a>
+            <a class="nav-link px-3" href="registration.html">Registration</a>
+            <a class="nav-link px-3" href="services.html">Services</a>
         </div>
-    </nav>
+    </div>
+</nav>
+<main class="container my-4">
     <h1 class="m-3">Pet Registration</h1>
-    <!-- <div id="registered-pets">
-        <ol id = "list">
-        </ol>
-    </div> -->
-
     <form class="bg-light border rounded p-4 m-3">
             <div class="mb-3">
                 <label class="form-label">Name</label>
@@ -59,20 +51,22 @@
             </div>
     </form>
     <h2 class="m-3">Registered Pets</h2>
-    <div class="container">
-        <table class="table table-bordered m-5">
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped align-middle">
             <thead>
                 <th>Name</th>
                 <th>Age</th>
                 <th>Gender</th>
                 <th>Service</th>
                 <th>Breed</th>
+                <th>Modify</th>
             </thead>
             <tbody id="tableBody">
     </div>
 
         </tbody>
     </table>
+</main>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="./scripts/registration.js"></script>
 </body>

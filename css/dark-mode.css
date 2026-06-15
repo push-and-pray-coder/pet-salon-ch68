@@ -1,0 +1,66 @@
+:root{
+    --background-color: #f4f4fb;
+    --surface-color:#fbfbff;
+    --text-color: #1a2744;
+    --accent-color: #008fff;
+}
+
+.dark-mode{
+    --background-color: #1a2744;
+    --surface-color: #23345a;
+    --text-color: #f4f4fb;
+    --accent-color: #45adff;
+}
+
+body {
+    background-color:var(--background-color);
+    transition: background-color ease 0.6s;
+}
+
+*{
+    margin:0px;
+    padding:0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-decoration: none;
+
+    border:blue;
+}
+
+.resume-container{
+    width: 25%;
+    border: solid 5px red;
+}
+
+.resume-container img{
+    width: 100%;
+}
+
+section{
+    display: flex;
+    height: 100vh;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+button, a {
+    background-color: var(--surface-color);
+    padding: 10px 15px;
+    border: 2px solid var(--accent-color);
+    color: var(--accent-color);
+    border-radius: 10px;
+    font-size: 50px;
+    cursor: pointer;
+}
+
+/*Resume Container Hidden by Default*/
+#resumeContainer{
+    display:none;
+}  
