@@ -1,11 +1,47 @@
- /**{
+/* *{
     border: red 1px solid;
-}  
+}   */
 
-div {
-    border: blue 1px solid m;
-} */
 
+
+:root{
+    --background-color: #F4F3F1;
+    --text-color: black;
+    --color: #2F3E36;
+}
+
+
+.dark-mode{
+    --background-color: #111814;
+    --text-color: white;
+}
+
+body.dark-mode .dark-mode-icon {
+    display: inline;
+}
+
+body.dark-mode .light-mode-icon {
+    display: none;
+}
+
+.dark-mode-icon{
+    display: none;
+}
+
+.theme-toggle{
+    border-style: none;
+    margin: 0;
+} 
+
+.theme-toggle svg{
+    width: 30px;
+    color: var(--text-color);
+} 
+
+/*Override BS colors so it works in dark mode*/
+.nav-link, .navbar-nav .nav-link.active, .navbar-brand{
+    color: var(--text-color);
+}
 
 /*104 Course examples*/
 .my-class{
@@ -13,8 +49,8 @@ div {
 }
 
 body {
-    background-color: #F4F3F1;
-    color: #2F3E36;
+    background-color: var(--background-color);
+    color: var(--text-color) !important;
 }
 
 .logo{
