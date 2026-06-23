@@ -12,6 +12,7 @@ $("#saveButton").click(function(e){
     };
 
     let users = JSON.parse(localStorage.getItem("user")) || [];
+    
     users.push(user);
     localStorage.setItem("user", JSON.stringify(users));
 
